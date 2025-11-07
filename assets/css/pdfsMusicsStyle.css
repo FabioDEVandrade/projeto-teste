@@ -1,0 +1,274 @@
+body {
+  background: linear-gradient(135deg, #2b00ff, #7a00ff);
+  color: #fff;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 40px 20px;
+  overflow-y: auto;
+}
+
+.btn-back {
+  position: fixed;
+  top: 20px;
+  left: 20px;
+  padding: 8px 14px;
+  font-size: 16px;
+  background-color: #4f46e5;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  z-index: 1000;
+  transition: background 0.3s;
+}
+
+.btn-back:hover {
+  background-color: #3730a3;
+}
+
+
+.logo {
+  display: block;
+  margin: 60px auto 20px auto;
+  width: 120px;
+  height: 120px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+h1 {
+  font-size: 2.8rem;
+  margin-bottom: 5px;
+}
+
+p {
+  opacity: 0.8;
+  margin-bottom: 30px;
+}
+
+.search-container {
+  display: flex;
+  align-items: center;
+  background: rgba(255, 255, 255, 0.1);
+  border-radius: 10px;
+  padding: 8px 12px;
+  width: 100%;
+  max-width: 400px;
+  margin-bottom: 25px;
+}
+
+.search-container input {
+  flex: 1;
+  background: transparent;
+  border: none;
+  color: #fff;
+  font-size: 1rem;
+  outline: none;
+}
+
+.search-container button {
+  background: transparent;
+  border: none;
+  color: #fff;
+  cursor: pointer;
+  font-size: 1.2rem;
+  transition: transform 0.2s, color 0.2s;
+}
+
+.search-container button:hover {
+  transform: scale(1.15);
+  color: #00c8ff;
+}
+
+#lista-pdfs div {
+  font-size: 1.1rem;
+  letter-spacing: 1px;
+  animation: fade 1s ease-in-out infinite alternate;
+}
+
+@keyframes fade {
+  from { opacity: 0.4; }
+  to { opacity: 1; }
+}
+
+ul {
+  list-style: none;
+  width: 100%;
+  max-width: 500px;
+}
+
+li {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: rgba(255, 255, 255, 0.1);
+  padding: 12px 16px;
+  border-radius: 10px;
+  margin-bottom: 10px;
+  transition: background 0.2s;
+}
+
+li:hover {
+  background: rgba(255, 255, 255, 0.2);
+}
+
+/* Ícone PDF principal */
+i.bi-filetype-pdf {
+  color: #ff5555;
+  font-size: 1.5rem;
+  transition: transform 0.3s ease, filter 0.3s ease, color 0.3s ease;
+}
+
+/* Efeito de brilho suave */
+i.bi-filetype-pdf:hover {
+  transform: scale(1.2) rotate(-5deg);
+  filter: drop-shadow(0 0 8px #ff9999);
+  color: #ff7777;
+}
+
+footer {
+  margin-top: 40px;
+  font-size: 0.9rem;
+  opacity: 0.7;
+  text-align: center;
+}
+
+.background-shape {
+  position: fixed;
+  width: 250px;
+  height: 250px;
+  border-radius: 50%;
+  filter: blur(100px);
+  opacity: 0.5;
+  z-index: -1;
+}
+
+.background-shape:first-child {
+  background: #6a00ff;
+  top: 50px;
+  left: -100px;
+}
+
+.background-shape:last-child {
+  background: #009dff;
+  bottom: 50px;
+  right: -100px;
+}
+
+/* Lista de instrumentos */
+.instr-list {
+  margin-top: 8px;
+  padding-left: 0;
+  transition: max-height 0.3s ease, opacity 0.3s ease;
+  opacity: 0;
+  overflow: hidden;
+  max-height: 0; /* 🔹 impede a lista de expandir antes do clique */
+}
+
+
+
+.instr-list.open {
+  opacity: 1;
+}
+
+.instr-list li {
+  list-style: none;
+  margin: 6px 0;
+  background: rgba(255, 255, 255, 0.1);
+  padding: 10px 16px;
+  border-radius: 8px;
+  cursor: default;
+  transition: background 0.2s;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.instr-list li:hover {
+  background: rgba(255, 255, 255, 0.2);
+}
+
+.music-title {
+  font-weight: 600;
+  text-transform: capitalize;
+  letter-spacing: 0.5px;
+}
+
+/* Ícone PDF à direita (clicável) */
+.pdf-icon-link i {
+  color: #ff5a5a;
+  font-size: 1.3rem;
+  transition: transform 0.2s ease, color 0.2s ease;
+}
+
+.pdf-icon-link:hover i {
+  transform: scale(1.15);
+  color: #ff8c8c;
+}
+
+.music-item {
+  flex-direction: column;
+  align-items: stretch;
+}
+
+.music-item > .music-title {
+  cursor: pointer;
+  width: 100%;
+}
+
+.music-item > .music-title:hover {
+  color: #00c8ff;
+}
+
+.instr-list {
+  margin-top: 8px;
+  padding-left: 0;
+  transition: max-height 0.3s ease, opacity 0.3s ease;
+  opacity: 0;
+  overflow: hidden;
+}
+
+.instr-list.open {
+  opacity: 1;
+}
+
+.instr-list li {
+  margin: 6px 0;
+  background: rgba(255, 255, 255, 0.12);
+  padding: 10px 16px;
+  border-radius: 8px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.instr-list li span {
+  font-weight: 500;
+}
+
+.pdf-icon-link i {
+  color: #ff5a5a;
+  font-size: 1.4rem;
+  transition: transform 0.2s ease, color 0.2s ease;
+}
+
+.pdf-icon-link:hover i {
+  transform: scale(1.15);
+  color: #ff8c8c;
+}
+
+
+/* Responsividade */
+@media (max-width: 600px) {
+  h1 {
+    font-size: 2rem;
+  }
+  .search-container {
+    max-width: 100%;
+  }
+  li {
+    font-size: 0.9rem;
+  }
+}
